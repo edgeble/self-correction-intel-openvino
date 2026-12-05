@@ -1,0 +1,39 @@
+NUMBERING THE SO-101 SERVOS
+(the arm came with every motor set to number 1; they must be 1..6)
+
+Open a terminal on the station laptop and run once:
+    cd ~/erh/physical-ai-studio/application/backend
+    P=.venv/bin/python
+
+WHITE ARM (follower, the one with the gripper). Its board has the serial ending 209345; find its port:
+    ls -l /dev/serial/by-id/
+It has been /dev/ttyACM0; the lines below assume that.
+State at 16:30 on 5 Dec: boxes 1 and 2 are numbered 11 and 12.
+
+Count the six black motor boxes from the bottom (board) up to the gripper:
+    1 base   2 shoulder   3 elbow   4 wrist bend   5 wrist turn   6 gripper
+Each box has two small white sockets. One cable joins each box to the next.
+
+For each remaining box, in order 3, 4, 5, 6:
+  a) join the cable from the previous box into this box (push both plugs in until they click);
+     leave this box's second socket, toward the gripper, EMPTY
+  b) $P ~/erh/list_ids.py /dev/ttyACM0
+        must show the numbered ones plus a new "1"
+        "1" missing: the cable you joined is not seated, or it is the wrong cable
+        two new boxes at once: unplug the farther one
+  c) $P ~/erh/next_id.py /dev/ttyACM0 13        (13 for box 3, 14 for box 4, 15 for box 5, 16 for box 6)
+
+When all six answer as 11..16:
+    $P ~/erh/finish_ids.py /dev/ttyACM0          renames them to 1..6
+    $P ~/erh/list_ids.py /dev/ttyACM0            must print [1, 2, 3, 4, 5, 6]
+
+BLACK ARM (leader, the one with the handle) the same way on its own board (serial ending 128020):
+start with only its base box joined to the board, then
+    $P ~/erh/set_id.py /dev/ttyACM1 1 11
+and continue with next_id 12..16 and finish_ids as above.
+
+Rules: never run two of these scripts at the same time; close Studio's robot wizard while they run;
+only one program may use a board's port at a time.
+
+After numbering: Studio at http://localhost:3000, Robots, Add robot, SO101 Follower, the white arm's port,
+the calibration wizard. The follower needs a 12 V adapter to move with force; the kit's adapters are 5 V.
