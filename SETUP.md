@@ -147,9 +147,10 @@ with runtime:
     runtime.run()
 ```
 
-Before any of that: `python examples/so101/read_joints.py --port <follower port>` from the PhysicalAI repo
-prints the joints live with torque off. That is also how a pick is "shown": move the gripper onto the brick
-by hand, read the joints, save them with the brick's place from the CHECK camera.
+Our scripts, in this order, each with its command in TODO.md: `cell/calib_from_board.py` turns the wizard's
+calibration into the JSON the plugin loads; `cell/teach.py` shows picks with torque off (move the gripper onto
+the brick by hand, press a key, the joints and the brick's pixel are saved); `cell/run.py` is the cell with
+the judge on or off. `~/erh/scan-loop.sh` on the laptop shows live which servos answer.
 
 ## 7. The judge, what it needs from the laptop
 
