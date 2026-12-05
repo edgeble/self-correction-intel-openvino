@@ -35,10 +35,16 @@ class BlobFinder:
     most of it). A pixel is "raised" when it is more than min_height_mm closer than the table.
     """
 
-    def __init__(self, min_height_mm: float = 8.0, max_height_mm: float = 80.0,
-                 min_area_px: int = 300, max_area_px: int = 40000):
+    def __init__(self, min_height_mm: float = 8.0, max_height_mm: float = 60.0,
+                 min_area_px: int = 300, max_area_px: int = 15000, roi: tuple | None = None):
+        """roi = (x, y, w, h) in pixels: only blobs whose centre lies inside count. Set it to the pick
+        zone so the arm, hands and the plates are never taken for a brick. Env PICK_ROI="x,y,w,h" also works."""
+        import os
         self.min_h, self.max_h = min_height_mm, max_height_mm
         self.min_area, self.max_area = min_area_px, max_area_px
+        if roi is None and os.environ.get("PICK_ROI"):
+            roi = tuple(int(v) for v in os.environ["PICK_ROI"].split(","))
+        self.roi = roi
         self.table_mm: float | None = None
 
     def learn_table(self, depth: np.ndarray) -> float:
@@ -85,6 +91,12 @@ class BlobFinder:
             area = cv2.contourArea(c)
             if area < self.min_area or area > self.max_area:
                 continue
+            if self.roi is not None:
+                bx, by, bw, bh = cv2.boundingRect(c)
+                cx, cy = bx + bw / 2, by + bh / 2
+                rx, ry, rw, rh = self.roi
+                if not (rx <= cx <= rx + rw and ry <= cy <= ry + rh):
+                    continue
             if best is None or area > cv2.contourArea(best):
                 best = c
         if best is None:

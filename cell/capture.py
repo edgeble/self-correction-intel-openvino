@@ -42,6 +42,7 @@ def main() -> int:
     ap.add_argument("--every", type=float, default=0.0, help="auto-save every N seconds instead of SPACE")
     ap.add_argument("--headless", action="store_true", help="no window (run over ssh); needs --every and --count")
     ap.add_argument("--count", type=int, default=0, help="stop after this many saved shots (0 = until q)")
+    ap.add_argument("--roi", default=None, help="pick zone x,y,w,h in pixels; blobs outside are ignored")
     a = ap.parse_args()
 
     split = "test" if (a.test or a.label == "defect") else "train"
@@ -51,7 +52,7 @@ def main() -> int:
     frame_dir.mkdir(parents=True, exist_ok=True)
 
     cam = open_realsense(a.serial)
-    finder = BlobFinder()
+    finder = BlobFinder(roi=tuple(int(v) for v in a.roi.split(",")) if a.roi else None)
     n = len(list(crop_dir.glob("*.png")))
     n0 = n
     last = time.monotonic()
@@ -61,6 +62,9 @@ def main() -> int:
         bgr = cv2.cvtColor(color.data, cv2.COLOR_RGB2BGR)
         blob = finder.find(depth.data)
         view = bgr.copy()
+        if finder.roi:
+            rx, ry, rw, rh = finder.roi
+            cv2.rectangle(view, (rx, ry), (rx + rw, ry + rh), (255, 200, 0), 1)
         if blob:
             x, y, w, h, height_mm, angle = blob
             cv2.rectangle(view, (x, y), (x + w, y + h), (0, 220, 0), 2)
