@@ -42,14 +42,35 @@ class BlobFinder:
         self.table_mm: float | None = None
 
     def learn_table(self, depth: np.ndarray) -> float:
-        valid = depth[depth > 0]
-        self.table_mm = float(np.median(valid)) if valid.size else 0.0
+        """Fit the table as a plane z = a*x + b*y + c through the depth picture, so a camera that is not
+        exactly vertical still gives a flat table and raised objects. Two passes: fit everything, then
+        refit on the points within 15 mm of the first plane (the table), leaving objects out."""
+        H, W = depth.shape
+        ys, xs = np.mgrid[0:H:4, 0:W:4]
+        z = depth[::4, ::4].astype(np.float32)
+        m = z > 0
+        if m.sum() < 100:
+            self.plane = None; self.table_mm = 0.0; return 0.0
+        A = np.stack([xs[m], ys[m], np.ones(m.sum())], 1).astype(np.float32)
+        coef, *_ = np.linalg.lstsq(A, z[m], rcond=None)
+        resid = z[m] - A @ coef
+        keep = np.abs(resid) < 15.0
+        if keep.sum() > 100:
+            coef, *_ = np.linalg.lstsq(A[keep], z[m][keep], rcond=None)
+        self.plane = coef
+        self.table_mm = float(np.median(z[m]))
         return self.table_mm
 
     def height_map(self, depth: np.ndarray) -> np.ndarray:
-        if self.table_mm is None:
+        """Height of every pixel above the table plane, in mm (positive = raised)."""
+        if getattr(self, "plane", None) is None:
             self.learn_table(depth)
-        h = (self.table_mm - depth.astype(np.float32))
+        if self.plane is None:
+            return np.zeros(depth.shape, np.float32)
+        H, W = depth.shape
+        ys, xs = np.mgrid[0:H, 0:W]
+        table = (self.plane[0] * xs + self.plane[1] * ys + self.plane[2]).astype(np.float32)
+        h = table - depth.astype(np.float32)
         h[depth == 0] = 0.0
         return h
 

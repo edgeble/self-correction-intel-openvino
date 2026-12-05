@@ -40,6 +40,8 @@ def main() -> int:
     ap.add_argument("--serial", default=None, help="RealSense serial; default: first found")
     ap.add_argument("--crop", type=int, default=160, help="crop side in px around the brick centre")
     ap.add_argument("--every", type=float, default=0.0, help="auto-save every N seconds instead of SPACE")
+    ap.add_argument("--headless", action="store_true", help="no window (run over ssh); needs --every and --count")
+    ap.add_argument("--count", type=int, default=0, help="stop after this many saved shots (0 = until q)")
     a = ap.parse_args()
 
     split = "test" if (a.test or a.label == "defect") else "train"
@@ -51,7 +53,8 @@ def main() -> int:
     cam = open_realsense(a.serial)
     finder = BlobFinder()
     n = len(list(crop_dir.glob("*.png")))
-    last = 0.0
+    n0 = n
+    last = time.monotonic()
     print(f"saving {a.label} crops to {crop_dir} (have {n}); SPACE = save, q = quit")
     while True:
         color, depth = cam.read_rgbd()
@@ -64,10 +67,15 @@ def main() -> int:
             cv2.putText(view, f"brick {height_mm:.0f} mm  {angle:.0f} deg", (x, max(20, y - 8)),
                         cv2.FONT_HERSHEY_SIMPLEX, 0.6, (0, 220, 0), 2)
         cv2.putText(view, f"{a.label} {split}  saved {n}", (10, 24), cv2.FONT_HERSHEY_SIMPLEX, 0.7, (255, 255, 255), 2)
-        cv2.imshow("capture", view)
-        k = cv2.waitKey(1) & 0xFF
+        if a.headless:
+            k = 0
+            time.sleep(0.05)
+            cv2.imwrite(str(Path(a.out) / "live.jpg"), view)        # look at it from anywhere
+        else:
+            cv2.imshow("capture", view)
+            k = cv2.waitKey(1) & 0xFF
         auto = a.every > 0 and time.monotonic() - last > a.every
-        if k == ord("q"):
+        if k == ord("q") or (a.count and n - n0 >= a.count):
             break
         if (k == ord(" ") or auto) and blob:
             stamp = time.strftime("%Y%m%d_%H%M%S") + f"_{int(time.time() * 1000) % 1000:03d}"
@@ -83,7 +91,9 @@ def main() -> int:
             n += 1
             last = time.monotonic()
             print(f"saved {stamp}  {a.label}  blob {x},{y} {w}x{h}  {height_mm:.0f} mm")
-    cv2.destroyAllWindows()
+    if not a.headless:
+        cv2.destroyAllWindows()
+    print(f"done: {n - n0} new {a.label} crops in {crop_dir}")
     return 0
 
 
