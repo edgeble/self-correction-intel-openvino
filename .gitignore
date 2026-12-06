@@ -1,5 +1,7 @@
-data/
-runs/
+data/bricks/
+runs/*/view.mp4
+runs/*/live.jpg
+runs/*/STOP
 models/anomalib/
 __pycache__/
 *.pyc
