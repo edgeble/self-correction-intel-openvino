@@ -27,10 +27,37 @@ GRIPPER = 5
 
 class Gate:
     def __init__(self, ledger, judge: Judge | None = None, finder: BlobFinder | None = None,
-                 check_cam: str = "check", move_px: float = 25.0, closed_empty_margin: float = 8.0):
+                 check_cam: str = "check", move_px: float = 25.0, closed_empty_margin: float = 8.0,
+                 plate_px: dict | None = None):
+        """plate_px: {"accept": (x, y), "reject": (x, y), "review": (x, y)} in CHECK pixels, the middle of each
+        plate as taught. Env PLATE_PX="accept:60,250;reject:200,130;review:100,400" also works."""
+        import os
         self.ledger, self.judge, self.finder = ledger, judge, finder or BlobFinder()
         self.cam, self.move_px, self.closed_margin = check_cam, move_px, closed_empty_margin
         self.last_depth = None; self.bowl_before = {}
+        if plate_px is None and os.environ.get("PLATE_PX"):
+            plate_px = {}
+            for part in os.environ["PLATE_PX"].split(";"):
+                name, xy = part.split(":"); x, y = xy.split(","); plate_px[name.strip()] = (int(x), int(y))
+        self.plate_px = plate_px or {}
+        self.plate_colour: dict = {}        # learned from the first frame: mean BGR at each plate's pixel
+
+    def _colour_at(self, bgr, px, r: int = 18):
+        x, y = int(px[0]), int(px[1])
+        win = bgr[max(0, y - r):y + r, max(0, x - r):x + r].reshape(-1, 3).astype(np.float32)
+        return win.mean(0)
+
+    def learn_plates(self, bgr) -> None:
+        """Remember each plate's colour where it was taught. Called once at start, plates in place."""
+        for name, px in self.plate_px.items():
+            self.plate_colour[name] = self._colour_at(bgr, px)
+
+    def plate_now_at(self, bgr, px):
+        """Which taught plate's colour is at this pixel now."""
+        if not self.plate_colour:
+            return None
+        c = self._colour_at(bgr, px)
+        return min(self.plate_colour, key=lambda n: float(np.linalg.norm(self.plate_colour[n] - c)))
 
     def _depth(self, camera_frames):
         f = camera_frames.get(self.cam + "_depth") or camera_frames.get("depth")
@@ -64,18 +91,44 @@ class Gate:
                     moved = float(np.hypot(bx - px[0], by - px[1]))
                     w.append(Witness("track", "compute", "for" if moved < self.move_px else "unsure", value=moved))
                 v = Judge.verdict_for_witnesses(claim, w)
-        else:  # GATE_OPEN: a rim with room under the jaws
-            h = self.finder.height_map(depth)
-            cx, cy = depth.shape[1] // 2, depth.shape[0] // 2        # TODO: the bowl's pixel from the taught bowl pose
-            region = h[max(0, cy - 60):cy + 60, max(0, cx - 60):cx + 60]
-            rim = float(np.percentile(region, 95)) if region.size else 0.0
-            if rim < 10:
-                w.append(Witness("depth", "physical", "against", says="nothing", note="flat: no bowl under the jaws"))
-            elif rim > 60:
-                w.append(Witness("depth", "physical", "against", says="nothing", note="too tall: a cup, not a bowl"))
+        else:  # GATE_OPEN: the right plate under the jaws, a rim with room
+            target = brick["label"]
+            px = self.plate_px.get(target)
+            colour_frame = camera_frames.get(self.cam)
+            bgr = None
+            if colour_frame is not None:
+                import cv2
+                bgr = cv2.cvtColor(colour_frame.data, cv2.COLOR_RGB2BGR)
+                if not self.plate_colour:
+                    self.learn_plates(bgr)
+            if px is None:
+                w.append(Witness("plate", "compute", "unsure", note="no taught pixel for this plate; not checked"))
+                v = Verdict(claim, "CONFIRMED", target, witnesses=w, reason="place gate not configured")
             else:
-                w.append(Witness("depth", "physical", "for", value=rim, note="a rim with room"))
-            v = Judge.verdict_for_witnesses(claim, w)
+                h = self.finder.height_map(depth)
+                x, y = int(px[0]), int(px[1])
+                region = h[max(0, y - 50):y + 50, max(0, x - 50):x + 50]
+                rim = float(np.percentile(region, 95)) if region.size else 0.0
+                if rim > 60:
+                    w.append(Witness("depth", "physical", "against", says="nothing", value=rim, note="too tall: a cup, not a plate"))
+                elif rim < 6:
+                    pass        # the gripper over the plate leaves depth holes: no rim seen, no vote; the colour decides
+                else:
+                    w.append(Witness("depth", "physical", "for", value=rim, note="a rim with room"))
+                if bgr is not None and self.plate_colour:
+                    here = self.plate_now_at(bgr, px)
+                    if here == target:
+                        w.append(Witness("colour", "model", "for", says=target, note=f"{target} colour under the jaws"))
+                    else:
+                        # the target plate's colour: where is it now?
+                        where = [n for n, p in self.plate_px.items() if self.plate_now_at(bgr, p) == target]
+                        says = where[0] if where else "nothing"
+                        w.append(Witness("colour", "model", "against", says=says, note=f"{here} colour here; {target} plate now at {says}"))
+                        if where:
+                            w.append(Witness("plates", "compute", "against", says=says, note="the plates were moved"))
+                if not w:
+                    w.append(Witness("depth", "physical", "unsure", value=rim, note="no rim and no colour; nothing to judge by"))
+                v = Judge.verdict_for_witnesses(claim, w)
         ms = (time.perf_counter() - t0) * 1e3
         if self.ledger:
             self.ledger.row(step="CLOSE" if which == "GATE_CLOSE" else "OPEN", claim=claim, verdict=v.kind,

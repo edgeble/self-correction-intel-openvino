@@ -12,20 +12,46 @@ import cv2
 import numpy as np
 
 
-def open_realsense(serial: str | None = None, width: int = 640, height: int = 480, fps: int = 30):
-    """Open the first (or given) RealSense with depth aligned to colour, via the PhysicalAI runtime."""
-    from physicalai.capture.cameras.realsense._camera import RealSenseCamera
+class _Frame:
+    def __init__(self, data):
+        self.data = data
 
-    if serial is None:
+
+class RealSense:
+    """The RealSense through pyrealsense2 directly: colour (RGB) and depth (mm) aligned to colour.
+    read_rgbd() returns two objects with a .data array, the same shape the PhysicalAI wrapper gives."""
+
+    def __init__(self, serial: str | None = None, width: int = 640, height: int = 480, fps: int = 30):
         import pyrealsense2 as rs
 
-        devs = rs.context().query_devices()
-        if len(devs) == 0:
-            raise RuntimeError("no RealSense found")
-        serial = devs[0].get_info(rs.camera_info.serial_number)
-    cam = RealSenseCamera(serial_number=serial, width=width, height=height, fps=fps, enable_depth=True)
-    cam.connect()
-    return cam
+        self.rs = rs
+        self.pipe = rs.pipeline()
+        cfg = rs.config()
+        if serial:
+            cfg.enable_device(serial)
+        cfg.enable_stream(rs.stream.color, width, height, rs.format.rgb8, fps)
+        cfg.enable_stream(rs.stream.depth, width, height, rs.format.z16, fps)
+        self.pipe.start(cfg)
+        self.align = rs.align(rs.stream.color)
+        for _ in range(10):                      # let exposure settle
+            self.pipe.wait_for_frames()
+
+    def read_rgbd(self):
+        fr = self.align.process(self.pipe.wait_for_frames())
+        color = np.asanyarray(fr.get_color_frame().get_data()).copy()
+        depth = np.asanyarray(fr.get_depth_frame().get_data()).copy()
+        return _Frame(color), _Frame(depth)
+
+    def read(self):
+        return self.read_rgbd()[0]
+
+    def close(self):
+        self.pipe.stop()
+
+
+def open_realsense(serial: str | None = None, width: int = 640, height: int = 480, fps: int = 30):
+    """Open the first (or given) RealSense with depth aligned to colour."""
+    return RealSense(serial, width, height, fps)
 
 
 class BlobFinder:
@@ -48,9 +74,10 @@ class BlobFinder:
         self.table_mm: float | None = None
 
     def learn_table(self, depth: np.ndarray) -> float:
-        """Fit the table as a plane z = a*x + b*y + c through the depth picture, so a camera that is not
-        exactly vertical still gives a flat table and raised objects. Two passes: fit everything, then
-        refit on the points within 15 mm of the first plane (the table), leaving objects out."""
+        """Fit the table as a plane z = a*x + b*y + c, so a camera that is not exactly vertical still gives a
+        flat table and raised objects. Robust: start from the pixels nearest the median depth, then refit
+        four times keeping only points within a shrinking band (40, 20, 10, 6 mm) of the current plane, so
+        the arm, the plates and the bricks drop out of the fit."""
         H, W = depth.shape
         ys, xs = np.mgrid[0:H:4, 0:W:4]
         z = depth[::4, ::4].astype(np.float32)
@@ -58,13 +85,20 @@ class BlobFinder:
         if m.sum() < 100:
             self.plane = None; self.table_mm = 0.0; return 0.0
         A = np.stack([xs[m], ys[m], np.ones(m.sum())], 1).astype(np.float32)
-        coef, *_ = np.linalg.lstsq(A, z[m], rcond=None)
-        resid = z[m] - A @ coef
-        keep = np.abs(resid) < 15.0
-        if keep.sum() > 100:
-            coef, *_ = np.linalg.lstsq(A[keep], z[m][keep], rcond=None)
+        zz = z[m]
+        med = np.median(zz)
+        keep = np.abs(zz - med) < 80.0                      # a first guess: around the median depth
+        coef = None
+        for band in (40.0, 20.0, 10.0, 6.0):
+            if keep.sum() < 100:
+                break
+            coef, *_ = np.linalg.lstsq(A[keep], zz[keep], rcond=None)
+            resid = zz - A @ coef
+            keep = np.abs(resid) < band
+        if coef is None:
+            coef, *_ = np.linalg.lstsq(A, zz, rcond=None)
         self.plane = coef
-        self.table_mm = float(np.median(z[m]))
+        self.table_mm = float(med)
         return self.table_mm
 
     def height_map(self, depth: np.ndarray) -> np.ndarray:
