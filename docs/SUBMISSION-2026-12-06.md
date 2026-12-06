@@ -1,7 +1,7 @@
 ---
 title: "A pick-and-place cell that never acts on an unverified claim"
 subtitle: "Intel Physical AI Challenge, ERH 2026, Zurich, 4 to 6 December 2026"
-author: "Team Edgeble  ·  github.com/openedev/edgeble-erh2026"
+author: "Team Edgeble  ·  github.com/edgeble/self-correction-intel-openvino"
 date: "6 December 2026"
 ---
 
@@ -107,7 +107,7 @@ Everything runs on the laptop CPU through OpenVINO: 133 ms per look, 10 ms of wh
 
 ## 10. Repository
 
-`github.com/openedev/edgeble-erh2026`, public for the review. It holds the code, the taught spots, the brick bank, the frozen public ResNet50 embedder as OpenVINO IR, the trained PatchCore IR, and the night's ledgers with crops. No customer data. `cell/` holds the runner, the mover, the gates, the depth finder, the teaching tool and the Anomalib training; `judge/` holds the embedder, the bank, the verdict rule and the ledger; `data/` the calibration and the taught spots; `runs/` the ledgers and crops from the night, copied from the station.
+`github.com/edgeble/self-correction-intel-openvino`, public for the review. It holds the code, the taught spots, the brick bank, the frozen public ResNet50 embedder as OpenVINO IR, the trained PatchCore IR, and the night's ledgers with crops. No customer data. `cell/` holds the runner, the mover, the gates, the depth finder, the teaching tool and the Anomalib training; `judge/` holds the embedder, the bank, the verdict rule and the ledger; `data/` the calibration and the taught spots; `runs/` the ledgers and crops from the night, copied from the station.
 
 ## 11. Backup video, 30 to 60 s, shot list
 
