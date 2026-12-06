@@ -1,5 +1,10 @@
 # Edgeble at ERH 2026, Zurich: a sorting cell that corrects itself
 
+![The cell running live, seen through Physical AI Studio: a defect brick at spot 4 sent to the blue REVIEW plate at 1:23 of the full take](docs/video/studio-live-run.gif)
+
+**Live take, 2 min, screen recording of the station during the judge-on run**: [edgeble-erh2026-studio-live-run.mp4](docs/video/edgeble-erh2026-studio-live-run.mp4). At 1:23 the defect brick at spot 4 is judged ABSTAIN, two classes equally near, and goes to the blue REVIEW plate for a person to decide.
+
+
 Intel Physical AI Challenge, 4 to 6 December 2026, J Floor Zurich. Team: Jagan Teki (on site), a second builder
 from Saturday afternoon, Bujji and Akhil remote.
 
