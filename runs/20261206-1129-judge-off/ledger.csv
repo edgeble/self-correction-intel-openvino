@@ -1,0 +1,62 @@
+id,time,brick,step,claim,verdict,label,distance,margin,ms,witnesses,outcome,note
+1,11:30:06,b1,SEE,good,CONFIRMED,good,-1,-1,171.8,,,anomalib 0.328 in 172 ms
+2,11:30:15,b1,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+3,11:34:48,b2,SEE,good,CONFIRMED,good,-1,-1,121.1,,,anomalib 0.330 in 121 ms
+4,11:34:48,b2,FIND,"brick at (399, 341)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 48 px away; put the brick on a dot
+5,11:34:52,b3,SEE,good,CONFIRMED,good,-1,-1,122.5,,,anomalib 0.359 in 122 ms
+6,11:35:00,b3,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 21.3
+7,11:35:10,b4,SEE,good,CONFIRMED,good,-1,-1,124.1,,,anomalib 0.377 in 124 ms
+8,11:35:18,b4,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+9,11:35:29,b5,SEE,defect,CONFIRMED,defect,-1,-1,131.6,,,anomalib 0.520 in 132 ms
+10,11:35:29,b5,FIND,"brick at (375, 368)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 70 px away; put the brick on a dot
+11,11:35:33,b6,SEE,defect,CONFIRMED,defect,-1,-1,123.6,,,anomalib 0.553 in 124 ms
+12,11:35:41,b6,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.7
+13,11:35:51,b7,SEE,defect,CONFIRMED,defect,-1,-1,124.5,,,anomalib 0.563 in 125 ms
+14,11:35:59,b7,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.0
+15,11:36:12,b8,SEE,good,CONFIRMED,good,-1,-1,137.7,,,anomalib 0.334 in 138 ms
+16,11:36:12,b8,FIND,"brick at (392, 338)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 43 px away; put the brick on a dot
+17,11:36:15,b9,SEE,good,CONFIRMED,good,-1,-1,135.6,,,anomalib 0.251 in 136 ms
+18,11:36:24,b9,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+19,11:36:36,b10,SEE,defect,CONFIRMED,defect,-1,-1,121.8,,,anomalib 0.551 in 122 ms
+20,11:36:44,b10,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.9
+21,11:36:54,b11,SEE,good,CONFIRMED,good,-1,-1,126.4,,,anomalib 0.365 in 126 ms
+22,11:36:54,b11,FIND,"brick at (309, 347)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 37 px away; put the brick on a dot
+23,11:36:57,b12,SEE,good,CONFIRMED,good,-1,-1,115.8,,,anomalib 0.414 in 116 ms
+24,11:36:57,b12,FIND,"brick at (315, 348)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 39 px away; put the brick on a dot
+25,11:37:00,b13,SEE,good,CONFIRMED,good,-1,-1,120.2,,,anomalib 0.410 in 120 ms
+26,11:37:00,b13,FIND,"brick at (315, 348)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 39 px away; put the brick on a dot
+27,11:37:04,b14,SEE,good,CONFIRMED,good,-1,-1,124.1,,,anomalib 0.421 in 124 ms
+28,11:37:04,b14,FIND,"brick at (330, 329)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+29,11:37:08,b15,SEE,good,CONFIRMED,good,-1,-1,128.6,,,anomalib 0.382 in 129 ms
+30,11:37:08,b15,FIND,"brick at (317, 349)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 40 px away; put the brick on a dot
+31,11:37:11,b16,SEE,good,CONFIRMED,good,-1,-1,122.6,,,anomalib 0.400 in 123 ms
+32,11:37:11,b16,FIND,"brick at (310, 354)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 44 px away; put the brick on a dot
+33,11:37:14,b17,SEE,good,CONFIRMED,good,-1,-1,120.6,,,anomalib 0.361 in 121 ms
+34,11:37:14,b17,FIND,"brick at (310, 353)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 43 px away; put the brick on a dot
+35,11:37:17,b18,SEE,good,CONFIRMED,good,-1,-1,120.9,,,anomalib 0.374 in 121 ms
+36,11:37:17,b18,FIND,"brick at (311, 353)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 43 px away; put the brick on a dot
+37,11:37:20,b19,SEE,good,CONFIRMED,good,-1,-1,116.8,,,anomalib 0.423 in 117 ms
+38,11:37:29,b19,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.7
+39,11:37:38,b20,SEE,good,CONFIRMED,good,-1,-1,115.5,,,anomalib 0.422 in 116 ms
+40,11:37:47,b20,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.7
+41,11:37:59,b21,SEE,good,CONFIRMED,good,-1,-1,123.9,,,anomalib 0.496 in 124 ms
+42,11:38:07,b21,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 12.7
+43,11:38:23,b22,SEE,good,CONFIRMED,good,-1,-1,127.6,,,anomalib 0.455 in 128 ms
+44,11:38:23,b22,FIND,"brick at (350, 363)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 59 px away; put the brick on a dot
+45,11:38:27,b23,SEE,good,CONFIRMED,good,-1,-1,117.1,,,anomalib 0.306 in 117 ms
+46,11:38:35,b23,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 37.0
+47,11:39:03,b24,SEE,good,CONFIRMED,good,-1,-1,113.3,,,anomalib 0.461 in 113 ms
+48,11:39:03,b24,FIND,"brick at (375, 338)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 43 px away; put the brick on a dot
+49,11:39:07,b25,SEE,good,CONFIRMED,good,-1,-1,130.0,,,anomalib 0.484 in 130 ms
+50,11:39:15,b25,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 18.8
+51,11:39:50,b26,SEE,good,CONFIRMED,good,-1,-1,120.3,,,anomalib 0.377 in 120 ms
+52,11:39:50,b26,FIND,"brick at (342, 358)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 54 px away; put the brick on a dot
+53,11:39:53,b27,SEE,defect,CONFIRMED,defect,-1,-1,120.0,,,anomalib 0.524 in 120 ms
+54,11:40:01,b27,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.7
+55,11:40:22,b28,SEE,good,CONFIRMED,good,-1,-1,115.0,,,anomalib 0.376 in 115 ms
+56,11:40:22,b28,FIND,"brick at (397, 353)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 59 px away; put the brick on a dot
+57,11:40:25,b29,SEE,good,CONFIRMED,good,-1,-1,122.0,,,anomalib 0.364 in 122 ms
+58,11:40:33,b29,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+59,11:40:45,b30,SEE,good,CONFIRMED,good,-1,-1,98.8,,,anomalib 0.345 in 99 ms
+60,11:40:53,b30,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.7
+61,11:41:03,b31,SEE,good,CONFIRMED,good,-1,-1,125.3,,,anomalib 0.389 in 125 ms

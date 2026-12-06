@@ -1,0 +1,367 @@
+id,time,brick,step,claim,verdict,label,distance,margin,ms,witnesses,outcome,note
+1,00:07:40,b1,SEE,good,CONFIRMED,good,0.63,0.077,174.4,light:for; bank:for:good,,anomalib 0.261 in 152 ms
+2,00:07:40,b1,FIND,"brick at (383, 370)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 75 px away; put the brick on a dot
+3,00:08:23,b2,SEE,good,CONFIRMED,good,0.695,0.072,121.9,light:for; bank:for:good,,anomalib 0.479 in 112 ms
+4,00:08:23,b2,FIND,"brick at (367, 380)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 79 px away; put the brick on a dot
+5,00:08:26,b3,SEE,good,CONFIRMED,good,0.691,0.263,140.3,light:for; bank:for:good,,anomalib 0.282 in 130 ms
+6,00:08:26,b3,FIND,"brick at (377, 299)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+7,00:08:29,b4,SEE,good,CONFIRMED,good,0.648,0.303,127.0,light:for; bank:for:good,,anomalib 0.470 in 116 ms
+8,00:08:38,b4,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.8
+9,00:08:41,b4,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,23.4,colour:for:accept,,witnesses agree
+10,00:10:29,b5,SEE,good,CONFIRMED,good,0.554,0.322,141.6,light:for; bank:for:good,,anomalib 0.356 in 132 ms
+11,00:10:29,b5,FIND,"brick at (388, 344)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 58 px away; put the brick on a dot
+12,00:10:31,b6,SEE,good,CONFIRMED,good,0.612,0.157,133.3,light:for; bank:for:good,,anomalib 0.458 in 123 ms
+13,00:10:39,b6,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.8
+14,00:10:42,b6,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.4,colour:for:accept,,witnesses agree
+15,00:11:00,b7,SEE,good,CONFIRMED,good,0.445,0.438,130.5,light:for; bank:for:good,,anomalib 0.319 in 121 ms
+16,00:11:00,b7,FIND,"brick at (371, 336)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 40 px away; put the brick on a dot
+17,00:11:02,b8,SEE,good,CONFIRMED,good,0.492,0.436,123.7,light:for; bank:for:good,,anomalib 0.280 in 114 ms
+18,00:11:10,b8,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+19,00:11:13,b8,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.2,colour:for:accept,,witnesses agree
+20,00:11:22,b9,SEE,good,CONFIRMED,good,0.53,0.347,133.0,light:for; bank:for:good,,anomalib 0.350 in 123 ms
+21,00:11:30,b9,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.8
+22,00:11:33,b9,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.3,colour:for:accept,,witnesses agree
+23,00:11:48,b10,SEE,good,CONFIRMED,good,0.538,0.296,133.6,light:for; bank:for:good,,anomalib 0.451 in 124 ms
+24,00:11:48,b10,FIND,"brick at (386, 318)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 42 px away; put the brick on a dot
+25,00:11:50,b11,SEE,defect,FLIP,good,0.564,0.359,128.7,light:for; bank:against:good; gap:against:good,,anomalib 0.505 in 119 ms
+26,00:11:50,b11,FIND,"brick at (399, 299)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 53 px away; put the brick on a dot
+27,00:11:52,b12,SEE,defect,FLIP,good,0.517,0.237,130.7,light:for; bank:against:good; gap:against:good,,anomalib 0.517 in 121 ms
+28,00:11:52,b12,FIND,"brick at (373, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+29,00:11:54,b13,SEE,defect,FLIP,good,0.442,0.266,131.2,light:for; bank:against:good; gap:against:good,,anomalib 0.519 in 121 ms
+30,00:11:54,b13,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+31,00:11:56,b14,SEE,good,CONFIRMED,good,0.477,0.257,129.2,light:for; bank:for:good,,anomalib 0.480 in 120 ms
+32,00:11:56,b14,FIND,"brick at (375, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+33,00:11:59,b15,SEE,good,CONFIRMED,good,0.499,0.276,125.4,light:for; bank:for:good,,anomalib 0.489 in 115 ms
+34,00:11:59,b15,FIND,"brick at (375, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+35,00:12:02,b16,SEE,defect,FLIP,good,0.533,0.246,144.2,light:for; bank:against:good; gap:against:good,,anomalib 0.524 in 134 ms
+36,00:12:02,b16,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+37,00:12:04,b17,SEE,good,CONFIRMED,good,0.496,0.28,130.6,light:for; bank:for:good,,anomalib 0.479 in 121 ms
+38,00:12:04,b17,FIND,"brick at (375, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+39,00:12:06,b18,SEE,good,CONFIRMED,good,0.467,0.257,131.5,light:for; bank:for:good,,anomalib 0.495 in 121 ms
+40,00:12:06,b18,FIND,"brick at (376, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+41,00:12:08,b19,SEE,good,CONFIRMED,good,0.457,0.281,157.7,light:for; bank:for:good,,anomalib 0.485 in 135 ms
+42,00:12:08,b19,FIND,"brick at (375, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+43,00:12:11,b20,SEE,defect,FLIP,good,0.553,0.256,136.9,light:for; bank:against:good; gap:against:good,,anomalib 0.502 in 127 ms
+44,00:12:11,b20,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+45,00:12:16,b21,SEE,defect,ABSTAIN,defect,0.578,0.016,126.3,light:for; bank:against:good,,anomalib 0.551 in 116 ms
+46,00:12:16,b21,FIND,"brick at (374, 285)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+47,00:12:18,b22,SEE,defect,FLIP,good,0.476,0.144,128.9,light:for; bank:against:good; gap:against:good,,anomalib 0.538 in 119 ms
+48,00:12:18,b22,FIND,"brick at (372, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+49,00:12:20,b23,SEE,defect,FLIP,good,0.476,0.116,131.7,light:for; bank:against:good; gap:against:good,,anomalib 0.554 in 122 ms
+50,00:12:20,b23,FIND,"brick at (374, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+51,00:12:22,b24,SEE,defect,ABSTAIN,defect,0.603,0.001,148.7,light:for; bank:against:good,,anomalib 0.538 in 139 ms
+52,00:12:22,b24,FIND,"brick at (374, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+53,00:12:25,b25,SEE,defect,FLIP,good,0.52,0.367,142.1,light:for; bank:against:good; gap:against:good,,anomalib 0.534 in 132 ms
+54,00:12:25,b25,FIND,"brick at (372, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+55,00:12:27,b26,SEE,good,CONFIRMED,good,0.568,0.351,137.7,light:for; bank:for:good,,anomalib 0.478 in 127 ms
+56,00:12:27,b26,FIND,"brick at (369, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 28 px away; put the brick on a dot
+57,00:12:29,b27,SEE,defect,ABSTAIN,defect,0.54,0.036,136.2,light:for; bank:against:good,,anomalib 0.559 in 126 ms
+58,00:12:29,b27,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+59,00:12:31,b28,SEE,defect,CONFIRMED,defect,0.576,0.059,123.9,light:for; bank:for:defect,,anomalib 0.557 in 113 ms
+60,00:12:31,b28,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+61,00:12:33,b29,SEE,defect,CONFIRMED,defect,0.555,0.051,139.0,light:for; bank:for:defect,,anomalib 0.552 in 129 ms
+62,00:12:33,b29,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+63,00:12:35,b30,SEE,defect,CONFIRMED,defect,0.525,0.089,129.4,light:for; bank:for:defect,,anomalib 0.579 in 120 ms
+64,00:12:35,b30,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+65,00:12:38,b31,SEE,defect,CONFIRMED,defect,0.536,0.082,120.5,light:for; bank:for:defect,,anomalib 0.558 in 111 ms
+66,00:12:38,b31,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+67,00:12:40,b32,SEE,defect,FLIP,good,0.502,0.123,131.6,light:for; bank:against:good; gap:against:good,,anomalib 0.566 in 122 ms
+68,00:12:40,b32,FIND,"brick at (373, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+69,00:12:42,b33,SEE,defect,CONFIRMED,defect,0.528,0.045,130.8,light:for; bank:for:defect,,anomalib 0.550 in 121 ms
+70,00:12:42,b33,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+71,00:12:44,b34,SEE,defect,CONFIRMED,defect,0.543,0.004,129.9,light:for; bank:for:defect,,anomalib 0.556 in 120 ms
+72,00:12:44,b34,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+73,00:12:46,b35,SEE,defect,CONFIRMED,defect,0.558,0.024,147.5,light:for; bank:for:defect,,anomalib 0.565 in 137 ms
+74,00:12:46,b35,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+75,00:12:49,b36,SEE,defect,CONFIRMED,defect,0.568,0.058,129.6,light:for; bank:for:defect,,anomalib 0.566 in 119 ms
+76,00:12:49,b36,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+77,00:12:51,b37,SEE,defect,FLIP,good,0.527,0.055,136.1,light:for; bank:against:good; gap:against:good,,anomalib 0.578 in 126 ms
+78,00:12:51,b37,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+79,00:12:53,b38,SEE,defect,ABSTAIN,defect,0.563,0.013,130.6,light:for; bank:against:good,,anomalib 0.564 in 120 ms
+80,00:12:53,b38,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+81,00:12:55,b39,SEE,defect,CONFIRMED,defect,0.577,0.007,126.9,light:for; bank:for:defect,,anomalib 0.560 in 117 ms
+82,00:12:55,b39,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+83,00:12:57,b40,SEE,defect,ABSTAIN,defect,0.578,0.003,122.2,light:for; bank:against:good,,anomalib 0.582 in 112 ms
+84,00:12:57,b40,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+85,00:13:00,b41,SEE,defect,ABSTAIN,defect,0.564,0.005,136.0,light:for; bank:against:good,,anomalib 0.559 in 126 ms
+86,00:13:00,b41,FIND,"brick at (374, 288)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+87,00:13:02,b42,SEE,defect,FLIP,good,0.504,0.09,137.6,light:for; bank:against:good; gap:against:good,,anomalib 0.556 in 128 ms
+88,00:13:02,b42,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+89,00:13:04,b43,SEE,defect,ABSTAIN,defect,0.582,0.026,134.0,light:for; bank:against:good,,anomalib 0.560 in 124 ms
+90,00:13:04,b43,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+91,00:13:06,b44,SEE,defect,FLIP,good,0.529,0.103,135.8,light:for; bank:against:good; gap:against:good,,anomalib 0.564 in 126 ms
+92,00:13:06,b44,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+93,00:13:08,b45,SEE,defect,FLIP,good,0.471,0.094,135.1,light:for; bank:against:good; gap:against:good,,anomalib 0.541 in 125 ms
+94,00:13:08,b45,FIND,"brick at (374, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+95,00:13:10,b46,SEE,defect,FLIP,good,0.506,0.077,132.6,light:for; bank:against:good; gap:against:good,,anomalib 0.574 in 123 ms
+96,00:13:10,b46,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+97,00:13:13,b47,SEE,defect,CONFIRMED,defect,0.565,0.02,126.4,light:for; bank:for:defect,,anomalib 0.567 in 117 ms
+98,00:13:13,b47,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+99,00:13:15,b48,SEE,defect,FLIP,good,0.529,0.078,129.7,light:for; bank:against:good; gap:against:good,,anomalib 0.554 in 120 ms
+100,00:13:15,b48,FIND,"brick at (373, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+101,00:13:17,b49,SEE,defect,ABSTAIN,defect,0.579,0.028,133.8,light:for; bank:against:good,,anomalib 0.547 in 124 ms
+102,00:13:17,b49,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+103,00:13:19,b50,SEE,defect,ABSTAIN,defect,0.517,0.039,129.9,light:for; bank:against:good,,anomalib 0.568 in 120 ms
+104,00:13:19,b50,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+105,00:13:21,b51,SEE,defect,ABSTAIN,defect,0.527,0.028,143.0,light:for; bank:against:good,,anomalib 0.564 in 121 ms
+106,00:13:21,b51,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+107,00:13:24,b52,SEE,defect,ABSTAIN,defect,0.534,0.038,136.9,light:for; bank:against:good,,anomalib 0.582 in 127 ms
+108,00:13:24,b52,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+109,00:13:26,b53,SEE,defect,ABSTAIN,defect,0.555,0.005,130.3,light:for; bank:against:good,,anomalib 0.560 in 120 ms
+110,00:13:26,b53,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+111,00:13:28,b54,SEE,defect,CONFIRMED,defect,0.598,0.086,133.0,light:for; bank:for:defect,,anomalib 0.570 in 124 ms
+112,00:13:28,b54,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+113,00:13:30,b55,SEE,defect,CONFIRMED,defect,0.585,0.022,132.4,light:for; bank:for:defect,,anomalib 0.547 in 123 ms
+114,00:13:30,b55,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+115,00:13:32,b56,SEE,defect,FLIP,good,0.526,0.111,134.1,light:for; bank:against:good; gap:against:good,,anomalib 0.544 in 124 ms
+116,00:13:32,b56,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+117,00:13:34,b57,SEE,defect,CONFIRMED,defect,0.583,0.035,138.8,light:for; bank:for:defect,,anomalib 0.554 in 129 ms
+118,00:13:34,b57,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+119,00:13:37,b58,SEE,defect,CONFIRMED,defect,0.566,0.068,135.7,light:for; bank:for:defect,,anomalib 0.566 in 126 ms
+120,00:13:37,b58,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+121,00:13:39,b59,SEE,defect,ABSTAIN,defect,0.523,0.03,135.2,light:for; bank:against:good,,anomalib 0.567 in 125 ms
+122,00:13:39,b59,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+123,00:13:41,b60,SEE,defect,ABSTAIN,defect,0.555,0.016,127.6,light:for; bank:against:good,,anomalib 0.556 in 118 ms
+124,00:13:41,b60,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+125,00:13:43,b61,SEE,defect,CONFIRMED,defect,0.585,0.009,138.0,light:for; bank:for:defect,,anomalib 0.554 in 128 ms
+126,00:13:43,b61,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+127,00:13:45,b62,SEE,defect,CONFIRMED,defect,0.554,0.083,124.3,light:for; bank:for:defect,,anomalib 0.558 in 115 ms
+128,00:13:45,b62,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+129,00:13:48,b63,SEE,defect,CONFIRMED,defect,0.558,0.007,146.7,light:for; bank:for:defect,,anomalib 0.566 in 125 ms
+130,00:13:48,b63,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+131,00:13:50,b64,SEE,defect,FLIP,good,0.551,0.051,132.7,light:for; bank:against:good; gap:against:good,,anomalib 0.558 in 122 ms
+132,00:13:50,b64,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+133,00:13:52,b65,SEE,defect,ABSTAIN,defect,0.545,0.023,133.3,light:for; bank:against:good,,anomalib 0.565 in 124 ms
+134,00:13:52,b65,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+135,00:13:54,b66,SEE,defect,CONFIRMED,defect,0.608,0.037,127.7,light:for; bank:for:defect,,anomalib 0.557 in 118 ms
+136,00:13:54,b66,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+137,00:13:56,b67,SEE,defect,CONFIRMED,defect,0.554,0.007,133.0,light:for; bank:for:defect,,anomalib 0.553 in 123 ms
+138,00:13:56,b67,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+139,00:13:58,b68,SEE,defect,CONFIRMED,defect,0.539,0.112,133.2,light:for; bank:for:defect,,anomalib 0.572 in 123 ms
+140,00:13:58,b68,FIND,"brick at (374, 288)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+141,00:14:01,b69,SEE,defect,ABSTAIN,defect,0.57,0.015,132.1,light:for; bank:against:good,,anomalib 0.554 in 122 ms
+142,00:14:01,b69,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+143,00:14:03,b70,SEE,defect,CONFIRMED,defect,0.553,0.015,155.2,light:for; bank:for:defect,,anomalib 0.566 in 122 ms
+144,00:14:03,b70,FIND,"brick at (374, 288)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+145,00:14:05,b71,SEE,defect,ABSTAIN,defect,0.575,0.011,136.9,light:for; bank:against:good,,anomalib 0.568 in 127 ms
+146,00:14:05,b71,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+147,00:14:07,b72,SEE,defect,CONFIRMED,defect,0.566,0.018,126.1,light:for; bank:for:defect,,anomalib 0.581 in 116 ms
+148,00:14:07,b72,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+149,00:14:09,b73,SEE,defect,ABSTAIN,defect,0.55,0.039,127.7,light:for; bank:against:good,,anomalib 0.556 in 118 ms
+150,00:14:09,b73,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+151,00:14:11,b74,SEE,defect,ABSTAIN,defect,0.56,0.008,131.8,light:for; bank:against:good,,anomalib 0.565 in 121 ms
+152,00:14:11,b74,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+153,00:14:14,b75,SEE,defect,ABSTAIN,defect,0.595,0.038,131.1,light:for; bank:against:good,,anomalib 0.571 in 122 ms
+154,00:14:14,b75,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+155,00:14:16,b76,SEE,defect,FLIP,good,0.496,0.076,131.5,light:for; bank:against:good; gap:against:good,,anomalib 0.568 in 121 ms
+156,00:14:16,b76,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+157,00:14:18,b77,SEE,defect,ABSTAIN,defect,0.524,0.039,129.5,light:for; bank:against:good,,anomalib 0.564 in 119 ms
+158,00:14:18,b77,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+159,00:14:20,b78,SEE,defect,FLIP,good,0.514,0.053,145.4,light:for; bank:against:good; gap:against:good,,anomalib 0.567 in 136 ms
+160,00:14:20,b78,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+161,00:14:22,b79,SEE,defect,ABSTAIN,defect,0.552,0.013,136.4,light:for; bank:against:good,,anomalib 0.571 in 126 ms
+162,00:14:22,b79,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+163,00:14:25,b80,SEE,defect,CONFIRMED,defect,0.577,0.027,128.3,light:for; bank:for:defect,,anomalib 0.559 in 119 ms
+164,00:14:25,b80,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+165,00:14:27,b81,SEE,defect,CONFIRMED,defect,0.546,0.046,126.2,light:for; bank:for:defect,,anomalib 0.566 in 116 ms
+166,00:14:27,b81,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+167,00:14:29,b82,SEE,defect,FLIP,good,0.506,0.096,136.1,light:for; bank:against:good; gap:against:good,,anomalib 0.562 in 127 ms
+168,00:14:29,b82,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+169,00:14:31,b83,SEE,defect,CONFIRMED,defect,0.617,0.052,136.9,light:for; bank:for:defect,,anomalib 0.572 in 127 ms
+170,00:14:31,b83,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+171,00:14:33,b84,SEE,defect,FLIP,good,0.55,0.091,132.5,light:for; bank:against:good; gap:against:good,,anomalib 0.562 in 123 ms
+172,00:14:33,b84,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+173,00:14:35,b85,SEE,defect,CONFIRMED,defect,0.563,0.033,133.4,light:for; bank:for:defect,,anomalib 0.573 in 124 ms
+174,00:14:35,b85,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+175,00:14:38,b86,SEE,defect,ABSTAIN,defect,0.557,0.024,127.6,light:for; bank:against:good,,anomalib 0.563 in 118 ms
+176,00:14:38,b86,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+177,00:14:40,b87,SEE,defect,CONFIRMED,defect,0.559,0.017,130.7,light:for; bank:for:defect,,anomalib 0.572 in 121 ms
+178,00:14:40,b87,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+179,00:14:42,b88,SEE,defect,ABSTAIN,defect,0.577,0.038,137.7,light:for; bank:against:good,,anomalib 0.578 in 127 ms
+180,00:14:42,b88,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+181,00:14:44,b89,SEE,defect,ABSTAIN,defect,0.599,0.006,131.7,light:for; bank:against:good,,anomalib 0.549 in 121 ms
+182,00:14:44,b89,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+183,00:14:46,b90,SEE,defect,FLIP,good,0.535,0.065,135.1,light:for; bank:against:good; gap:against:good,,anomalib 0.585 in 125 ms
+184,00:14:46,b90,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+185,00:14:49,b91,SEE,defect,FLIP,good,0.5,0.08,128.9,light:for; bank:against:good; gap:against:good,,anomalib 0.573 in 119 ms
+186,00:14:49,b91,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+187,00:14:51,b92,SEE,defect,CONFIRMED,defect,0.531,0.072,138.3,light:for; bank:for:defect,,anomalib 0.571 in 128 ms
+188,00:14:51,b92,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+189,00:14:53,b93,SEE,defect,ABSTAIN,defect,0.544,0.031,129.8,light:for; bank:against:good,,anomalib 0.560 in 119 ms
+190,00:14:53,b93,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+191,00:14:55,b94,SEE,defect,ABSTAIN,defect,0.562,0.011,131.2,light:for; bank:against:good,,anomalib 0.556 in 121 ms
+192,00:14:55,b94,FIND,"brick at (374, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+193,00:14:57,b95,SEE,defect,ABSTAIN,defect,0.508,0.044,138.4,light:for; bank:against:good,,anomalib 0.565 in 117 ms
+194,00:14:57,b95,FIND,"brick at (374, 288)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+195,00:15:00,b96,SEE,defect,FLIP,good,0.526,0.056,127.8,light:for; bank:against:good; gap:against:good,,anomalib 0.559 in 118 ms
+196,00:15:00,b96,FIND,"brick at (374, 288)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+197,00:15:02,b97,SEE,defect,ABSTAIN,defect,0.509,0.041,137.4,light:for; bank:against:good,,anomalib 0.557 in 127 ms
+198,00:15:02,b97,FIND,"brick at (375, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 33 px away; put the brick on a dot
+199,00:15:04,b98,SEE,defect,FLIP,good,0.572,0.052,130.3,light:for; bank:against:good; gap:against:good,,anomalib 0.552 in 120 ms
+200,00:15:04,b98,FIND,"brick at (373, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+201,00:15:06,b99,SEE,defect,CONFIRMED,defect,0.527,0.015,132.2,light:for; bank:for:defect,,anomalib 0.575 in 123 ms
+202,00:15:06,b99,FIND,"brick at (374, 288)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+203,00:15:08,b100,SEE,defect,FLIP,good,0.501,0.132,136.2,light:for; bank:against:good; gap:against:good,,anomalib 0.547 in 127 ms
+204,00:15:08,b100,FIND,"brick at (373, 287)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+205,00:15:10,b101,SEE,good,CONFIRMED,good,0.585,0.267,138.0,light:for; bank:for:good,,anomalib 0.322 in 128 ms
+206,00:15:10,b101,FIND,"brick at (373, 280)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+207,00:15:13,b102,SEE,defect,CONFIRMED,defect,0.669,0.006,132.3,light:for; bank:for:defect,,anomalib 0.524 in 122 ms
+208,00:15:13,b102,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+209,00:15:15,b103,SEE,defect,ABSTAIN,defect,0.618,0.017,129.8,light:for; bank:against:good,,anomalib 0.523 in 120 ms
+210,00:15:15,b103,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+211,00:15:17,b104,SEE,defect,FLIP,good,0.595,0.156,134.8,light:for; bank:against:good; gap:against:good,,anomalib 0.537 in 125 ms
+212,00:15:17,b104,FIND,"brick at (373, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+213,00:15:19,b105,SEE,defect,FLIP,good,0.556,0.117,137.9,light:for; bank:against:good; gap:against:good,,anomalib 0.525 in 127 ms
+214,00:15:19,b105,FIND,"brick at (373, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+215,00:15:21,b106,SEE,defect,FLIP,good,0.575,0.109,127.0,light:for; bank:against:good; gap:against:good,,anomalib 0.524 in 117 ms
+216,00:15:21,b106,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+217,00:15:25,b107,SEE,defect,ABSTAIN,defect,0.634,0.04,130.9,light:for; bank:against:good,,anomalib 0.533 in 121 ms
+218,00:15:25,b107,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+219,00:15:27,b108,SEE,defect,FLIP,good,0.546,0.086,133.1,light:for; bank:against:good; gap:against:good,,anomalib 0.525 in 124 ms
+220,00:15:27,b108,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+221,00:15:29,b109,SEE,defect,FLIP,good,0.415,0.168,138.0,light:for; bank:against:good; gap:against:good,,anomalib 0.510 in 128 ms
+222,00:15:29,b109,FIND,"brick at (373, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+223,00:15:31,b110,SEE,defect,ABSTAIN,defect,0.659,0.05,130.6,light:for; bank:against:good,,anomalib 0.516 in 121 ms
+224,00:15:31,b110,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+225,00:15:33,b111,SEE,defect,CONFIRMED,defect,0.61,0.06,123.6,light:for; bank:for:defect,,anomalib 0.559 in 113 ms
+226,00:15:33,b111,FIND,"brick at (374, 279)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+227,00:15:35,b112,SEE,defect,FLIP,good,0.599,0.094,131.4,light:for; bank:against:good; gap:against:good,,anomalib 0.530 in 122 ms
+228,00:15:35,b112,FIND,"brick at (373, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+229,00:15:39,b113,SEE,defect,FLIP,good,0.498,0.127,136.5,light:for; bank:against:good; gap:against:good,,anomalib 0.513 in 127 ms
+230,00:15:39,b113,FIND,"brick at (373, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+231,00:15:41,b114,SEE,defect,CONFIRMED,defect,0.602,0.007,127.8,light:for; bank:for:defect,,anomalib 0.547 in 118 ms
+232,00:15:41,b114,FIND,"brick at (374, 279)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+233,00:15:44,b115,SEE,defect,FLIP,good,0.597,0.065,127.1,light:for; bank:against:good; gap:against:good,,anomalib 0.519 in 117 ms
+234,00:15:44,b115,FIND,"brick at (374, 278)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+235,00:15:47,b116,SEE,good,CONFIRMED,good,0.556,0.324,148.5,light:for; bank:for:good,,anomalib 0.347 in 127 ms
+236,00:15:47,b116,FIND,"brick at (375, 307)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+237,00:15:49,b117,SEE,defect,CONFIRMED,defect,0.706,0.053,140.9,light:for; bank:for:defect,,anomalib 0.572 in 131 ms
+238,00:15:49,b117,FIND,"brick at (371, 295)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+239,00:15:51,b118,SEE,defect,CONFIRMED,defect,0.469,0.243,128.1,light:for; bank:for:defect,,anomalib 0.547 in 118 ms
+240,00:15:51,b118,FIND,"brick at (371, 295)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+241,00:15:53,b119,SEE,defect,CONFIRMED,defect,0.445,0.25,136.1,light:for; bank:for:defect,,anomalib 0.545 in 126 ms
+242,00:15:53,b119,FIND,"brick at (371, 295)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+243,00:15:55,b120,SEE,defect,CONFIRMED,defect,0.451,0.278,140.6,light:for; bank:for:defect,,anomalib 0.561 in 131 ms
+244,00:15:55,b120,FIND,"brick at (371, 295)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+245,00:15:57,b121,SEE,defect,CONFIRMED,defect,0.492,0.106,133.4,light:for; bank:for:defect,,anomalib 0.570 in 124 ms
+246,00:16:05,b121,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+247,00:16:13,b121,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.0
+248,00:16:17,b121,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.0,colour:for:reject,,witnesses agree
+249,00:16:26,b122,SEE,good,CONFIRMED,good,0.612,0.247,135.2,light:for; bank:for:good,,anomalib 0.337 in 125 ms
+250,00:16:34,b122,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.1
+251,00:16:37,b122,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,4.1,colour:for:accept,,witnesses agree
+252,00:16:44,b123,SEE,good,CONFIRMED,good,0.548,0.237,137.5,light:for; bank:for:good,,anomalib 0.393 in 128 ms
+253,00:16:44,b123,FIND,"brick at (267, 272)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 34 px away; put the brick on a dot
+254,00:16:46,b124,SEE,good,ABSTAIN,good,0.768,0.006,136.4,light:for; bank:against:defect,,anomalib 0.498 in 126 ms
+255,00:16:54,b124,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+256,00:17:03,b124,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.0
+257,00:17:06,b124,OPEN,bowl review,CONFIRMED,bowl review,-1.0,-1.0,5.0,depth:for; colour:for:review,,witnesses agree
+258,00:17:50,b125,SEE,defect,FLIP,good,0.441,0.285,132.3,light:for; bank:against:good; gap:against:good,,anomalib 0.527 in 122 ms
+259,00:17:50,b125,FIND,"brick at (373, 294)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 28 px away; put the brick on a dot
+260,00:17:52,b126,SEE,defect,FLIP,good,0.4,0.271,133.0,light:for; bank:against:good; gap:against:good,,anomalib 0.525 in 123 ms
+261,00:17:52,b126,FIND,"brick at (373, 294)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 28 px away; put the brick on a dot
+262,00:17:54,b127,SEE,defect,FLIP,good,0.575,0.192,132.1,light:for; bank:against:good; gap:against:good,,anomalib 0.516 in 122 ms
+263,00:17:54,b127,FIND,"brick at (379, 309)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 33 px away; put the brick on a dot
+264,00:17:56,b128,SEE,good,CONFIRMED,good,0.53,0.374,142.5,light:for; bank:for:good,,anomalib 0.336 in 132 ms
+265,00:17:56,b128,FIND,"brick at (382, 328)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 43 px away; put the brick on a dot
+266,00:18:00,b129,SEE,defect,CONFIRMED,defect,0.568,0.311,131.5,light:for; bank:for:defect,,anomalib 0.544 in 121 ms
+267,00:18:08,b129,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+268,00:18:16,b129,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.7
+269,00:18:19,b129,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.5,colour:for:reject,,witnesses agree
+270,00:18:41,b130,SEE,defect,CONFIRMED,defect,0.376,0.515,135.6,light:for; bank:for:defect,,anomalib 0.563 in 126 ms
+271,00:18:49,b130,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.1
+272,00:18:53,b130,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.5,colour:for:reject,,witnesses agree
+273,00:19:02,b131,SEE,good,CONFIRMED,good,0.707,0.107,128.3,light:for; bank:for:good,,anomalib 0.492 in 119 ms
+274,00:19:10,b131,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.3
+275,00:19:13,b131,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.7,colour:for:accept,,witnesses agree
+276,00:19:20,b132,SEE,defect,FLIP,good,0.567,0.174,137.7,light:for; bank:against:good; gap:against:good,,anomalib 0.511 in 128 ms
+277,00:19:20,b132,FIND,"brick at (306, 336)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+278,00:19:22,b133,SEE,defect,CONFIRMED,defect,0.462,0.203,139.3,light:for; bank:for:defect,,anomalib 0.564 in 129 ms
+279,00:19:30,b133,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.7
+280,00:19:33,b133,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,11.1,colour:for:reject,,witnesses agree
+281,00:20:35,b134,SEE,good,CONFIRMED,good,0.631,0.211,138.5,light:for; bank:for:good,,anomalib 0.443 in 129 ms
+282,00:20:43,b134,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 15.2
+283,00:20:46,b134,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.1,colour:for:accept,,witnesses agree
+284,00:20:57,b135,SEE,good,CONFIRMED,good,0.535,0.297,131.1,light:for; bank:for:good,,anomalib 0.410 in 121 ms
+285,00:21:05,b135,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+286,00:21:13,b135,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+287,00:21:21,b135,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 15.3
+288,00:21:24,b135,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.7,colour:for:accept,,witnesses agree
+289,00:21:29,b136,SEE,defect,FLIP,good,0.547,0.229,136.7,light:for; bank:against:good; gap:against:good,,anomalib 0.530 in 126 ms
+290,00:21:37,b136,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.3
+291,00:21:40,b136,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.0,colour:for:accept,,witnesses agree
+292,00:21:45,b137,SEE,defect,CONFIRMED,defect,0.607,0.212,134.7,light:for; bank:for:defect,,anomalib 0.560 in 125 ms
+293,00:21:54,b137,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.2
+294,00:21:57,b137,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.5,colour:for:reject,,witnesses agree
+295,00:22:02,b138,SEE,good,CONFIRMED,good,0.509,0.157,143.5,light:for; bank:for:good,,anomalib 0.388 in 134 ms
+296,00:22:02,b138,FIND,"brick at (267, 238)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 48 px away; put the brick on a dot
+297,00:22:04,b139,SEE,good,CONFIRMED,good,0.662,0.186,144.9,light:for; bank:for:good,,anomalib 0.295 in 122 ms
+298,00:22:04,b139,FIND,"brick at (312, 348)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 38 px away; put the brick on a dot
+299,00:22:06,b140,SEE,defect,CONFIRMED,defect,0.74,0.007,129.0,light:for; bank:for:defect,,anomalib 0.612 in 119 ms
+300,00:22:14,b140,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.7
+301,00:22:18,b140,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.1,colour:for:reject,,witnesses agree
+302,00:22:23,b141,SEE,good,CONFIRMED,good,0.699,0.172,148.7,light:for; bank:for:good,,anomalib 0.400 in 139 ms
+303,00:22:31,b141,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.3
+304,00:22:34,b141,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.3,colour:for:accept,,witnesses agree
+305,00:22:40,b142,SEE,defect,CONFIRMED,defect,0.674,0.143,141.4,light:for; bank:for:defect,,anomalib 0.585 in 131 ms
+306,00:22:48,b142,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+307,00:22:56,b142,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+308,00:23:05,b142,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+309,00:23:06,b143,SEE,good,CONFIRMED,good,0.522,0.187,122.3,light:for; bank:for:good,,anomalib 0.389 in 112 ms
+310,00:23:06,b143,FIND,"brick at (351, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+311,00:23:08,b144,SEE,good,CONFIRMED,good,0.581,0.148,128.3,light:for; bank:for:good,,anomalib 0.378 in 119 ms
+312,00:23:08,b144,FIND,"brick at (350, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+313,00:23:11,b145,SEE,good,CONFIRMED,good,0.583,0.128,133.1,light:for; bank:for:good,,anomalib 0.364 in 123 ms
+314,00:23:11,b145,FIND,"brick at (351, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+315,00:23:13,b146,SEE,good,CONFIRMED,good,0.55,0.166,139.0,light:for; bank:for:good,,anomalib 0.366 in 129 ms
+316,00:23:13,b146,FIND,"brick at (351, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+317,00:23:15,b147,SEE,good,CONFIRMED,good,0.579,0.124,128.3,light:for; bank:for:good,,anomalib 0.365 in 118 ms
+318,00:23:15,b147,FIND,"brick at (350, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+319,00:23:17,b148,SEE,good,CONFIRMED,good,0.535,0.171,139.3,light:for; bank:for:good,,anomalib 0.370 in 129 ms
+320,00:23:17,b148,FIND,"brick at (351, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+321,00:24:01,b149,SEE,good,CONFIRMED,good,0.597,0.131,130.1,light:for; bank:for:good,,anomalib 0.365 in 120 ms
+322,00:24:01,b149,FIND,"brick at (353, 242)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+323,00:24:03,b150,SEE,good,CONFIRMED,good,0.571,0.183,132.4,light:for; bank:for:good,,anomalib 0.427 in 122 ms
+324,00:24:11,b150,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.1
+325,00:24:14,b150,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,10.7,colour:for:accept,,witnesses agree
+326,00:24:20,b151,SEE,good,CONFIRMED,good,0.6,0.185,137.6,light:for; bank:for:good,,anomalib 0.324 in 128 ms
+327,00:24:29,b151,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.3
+328,00:24:32,b151,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.4,colour:for:accept,,witnesses agree
+329,00:24:37,b152,SEE,defect,FLIP,good,0.592,0.185,131.4,light:for; bank:against:good; gap:against:good,,anomalib 0.634 in 121 ms
+330,00:24:45,b152,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+331,00:24:53,b152,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+332,00:25:01,b152,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+333,00:26:04,b153,SEE,good,CONFIRMED,good,0.454,0.162,128.9,light:for; bank:for:good,,anomalib 0.352 in 119 ms
+334,00:26:13,b153,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+335,00:26:21,b153,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 28.8
+336,00:26:24,b153,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,6.3,colour:for:accept,,witnesses agree
+337,00:27:10,b154,SEE,good,CONFIRMED,good,0.506,0.21,128.2,light:for; bank:for:good,,anomalib 0.320 in 117 ms
+338,00:27:18,b154,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 11.2
+339,00:27:27,b154,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 30.9
+340,00:27:30,b154,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.8,colour:for:accept,,witnesses agree
+341,00:27:35,b155,SEE,good,CONFIRMED,good,0.584,0.307,138.4,light:for; bank:for:good,,anomalib 0.405 in 127 ms
+342,00:27:35,b155,FIND,"brick at (330, 240)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 36 px away; put the brick on a dot
+343,00:27:37,b156,SEE,good,CONFIRMED,good,0.566,0.183,128.4,light:for; bank:for:good,,anomalib 0.353 in 119 ms
+344,00:27:37,b156,FIND,"brick at (346, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+345,00:27:39,b157,SEE,good,CONFIRMED,good,0.573,0.201,118.2,light:for; bank:for:good,,anomalib 0.407 in 108 ms
+346,00:27:39,b157,FIND,"brick at (352, 247)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 27 px away; put the brick on a dot
+347,00:27:41,b158,SEE,good,CONFIRMED,good,0.466,0.226,126.5,light:for; bank:for:good,,anomalib 0.365 in 117 ms
+348,00:27:49,b158,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.8
+349,00:27:53,b158,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,10.8,colour:for:accept,,witnesses agree
+350,00:27:58,b159,SEE,good,CONFIRMED,good,0.468,0.111,130.2,light:for; bank:for:good,,anomalib 0.410 in 120 ms
+351,00:28:06,b159,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 11.2
+352,00:28:14,b159,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+353,00:28:22,b159,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+354,00:28:23,b160,SEE,good,CONFIRMED,good,0.528,0.229,147.2,light:for; bank:for:good,,anomalib 0.401 in 136 ms
+355,00:28:32,b160,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 10.3
+356,00:28:40,b160,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+357,00:28:48,b160,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+358,00:28:49,b161,SEE,good,CONFIRMED,good,0.538,0.161,136.0,light:for; bank:for:good,,anomalib 0.408 in 126 ms
+359,00:28:57,b161,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+360,00:29:05,b161,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+361,00:29:13,b161,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 20.4
+362,00:29:17,b161,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.7,colour:for:accept,,witnesses agree
+363,00:29:25,b162,SEE,good,CONFIRMED,good,0.466,0.201,136.0,light:for; bank:for:good,,anomalib 0.424 in 126 ms
+364,00:29:33,b162,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 11.7
+365,00:29:41,b162,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 9.1
+366,00:29:49,b162,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9

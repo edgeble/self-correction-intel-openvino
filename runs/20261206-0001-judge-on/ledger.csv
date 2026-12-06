@@ -1,0 +1,11 @@
+id,time,brick,step,claim,verdict,label,distance,margin,ms,witnesses,outcome,note
+1,00:01:22,b1,SEE,good,CONFIRMED,good,0.382,0.364,173.4,light:for; bank:for:good,,anomalib 0.279 in 160 ms
+2,00:01:30,b1,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+3,00:01:34,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,14.8,depth:unsure; colour:for:accept,,witnesses disagree; hold
+4,00:01:34,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,5.3,depth:unsure; colour:for:accept,,witnesses disagree; hold
+5,00:01:35,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,5.3,depth:unsure; colour:for:accept,,witnesses disagree; hold
+6,00:01:36,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,5.1,depth:unsure; colour:for:accept,,witnesses disagree; hold
+7,00:01:37,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,5.1,depth:unsure; colour:for:accept,,witnesses disagree; hold
+8,00:01:38,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,5.2,depth:unsure; colour:for:accept,,witnesses disagree; hold
+9,00:01:38,b1,OPEN,bowl accept,HOLD,bowl accept,-1.0,-1.0,5.9,depth:unsure; colour:for:accept,,witnesses disagree; hold
+10,00:01:39,b1,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.8,depth:for; colour:for:accept,,witnesses agree

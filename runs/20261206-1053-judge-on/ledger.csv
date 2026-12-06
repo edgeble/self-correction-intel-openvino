@@ -1,0 +1,118 @@
+id,time,brick,step,claim,verdict,label,distance,margin,ms,witnesses,outcome,note
+1,10:54:22,b1,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+2,10:54:30,b2,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+3,10:54:49,b3,SEE,good,CONFIRMED,good,0.42,0.276,158.8,light:for; bank:for:good,,anomalib 0.379 in 148 ms
+4,10:54:49,b3,FIND,"brick at (273, 304)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 35 px away; put the brick on a dot
+5,10:54:53,b4,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+6,10:55:06,b5,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+7,10:55:42,b6,SEE,good,CONFIRMED,good,0.53,0.016,128.6,light:for; bank:for:good,,anomalib 0.337 in 119 ms
+8,10:55:42,b6,FIND,"brick at (241, 361)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 83 px away; put the brick on a dot
+9,10:55:56,b7,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+10,11:04:06,b8,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+11,11:04:09,b9,SEE,good,CONFIRMED,good,0.616,0.32,136.3,light:for; bank:for:good,,anomalib 0.321 in 126 ms
+12,11:04:17,b9,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+13,11:04:21,b9,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,16.5,colour:for:accept,,witnesses agree
+14,11:04:34,b10,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+15,11:04:37,b11,SEE,good,CONFIRMED,good,0.553,0.451,129.7,light:for; bank:for:good,,anomalib 0.376 in 119 ms
+16,11:04:45,b11,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.6
+17,11:04:48,b11,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,3.9,colour:for:accept,,witnesses agree
+18,11:04:56,b12,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+19,11:04:59,b13,SEE,good,CONFIRMED,good,0.537,0.361,133.3,light:for; bank:for:good,,anomalib 0.389 in 124 ms
+20,11:05:07,b13,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+21,11:05:11,b13,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.4,colour:for:accept,,witnesses agree
+22,11:05:18,b14,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+23,11:05:21,b15,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+24,11:05:24,b16,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+25,11:05:27,b17,SEE,good,CONFIRMED,good,0.606,0.239,134.4,light:for; bank:for:good,,anomalib 0.285 in 124 ms
+26,11:05:36,b17,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 15.1
+27,11:05:39,b17,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,6.8,colour:for:accept,,witnesses agree
+28,11:05:46,b18,SEE,defect,CONFIRMED,defect,0.519,0.341,135.2,light:for; bank:for:defect,,anomalib 0.534 in 125 ms
+29,11:05:54,b18,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.0
+30,11:05:57,b18,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.6,depth:for; colour:for:reject,,witnesses agree
+31,11:06:08,b19,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+32,11:06:11,b20,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+33,11:06:14,b21,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+34,11:06:18,b22,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+35,11:06:23,b23,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+36,11:06:26,b24,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+37,11:06:29,b25,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+38,11:06:41,b26,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+39,11:06:44,b27,SEE,good,CONFIRMED,good,0.601,0.28,147.7,light:for; bank:for:good,,anomalib 0.452 in 125 ms
+40,11:06:53,b27,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 12.5
+41,11:07:01,b27,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+42,11:07:09,b27,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 12.3
+43,11:07:17,b28,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+44,11:07:20,b29,SEE,good,CONFIRMED,good,0.498,0.339,134.0,light:for; bank:for:good,,anomalib 0.288 in 124 ms
+45,11:07:20,b29,FIND,"brick at (376, 298)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+46,11:07:23,b30,SEE,good,CONFIRMED,good,0.572,0.25,130.4,light:for; bank:for:good,,anomalib 0.313 in 121 ms
+47,11:07:23,b30,FIND,"brick at (375, 297)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+48,11:07:26,b31,SEE,good,CONFIRMED,good,0.599,0.32,126.7,light:for; bank:for:good,,anomalib 0.347 in 116 ms
+49,11:07:26,b31,FIND,"brick at (376, 297)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 30 px away; put the brick on a dot
+50,11:09:01,b32,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+51,11:09:13,b33,SEE,defect,ABSTAIN,defect,0.692,0.038,140.3,light:for; bank:against:good,,anomalib 0.564 in 119 ms
+52,11:09:13,b33,FIND,"brick at (374, 289)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 31 px away; put the brick on a dot
+53,11:09:24,b34,SEE,good,CONFIRMED,good,0.627,0.243,131.8,light:for; bank:for:good,,anomalib 0.306 in 122 ms
+54,11:09:32,b34,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+55,11:09:36,b34,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,6.7,colour:for:accept,,witnesses agree
+56,11:09:43,b35,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+57,11:09:58,b36,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+58,11:10:08,b37,SEE,defect,FLIP,good,0.541,0.35,133.6,light:for; bank:against:good; gap:against:good,,anomalib 0.521 in 123 ms
+59,11:10:16,b37,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 18.7
+60,11:10:20,b37,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.9,depth:for; colour:for:accept,,witnesses agree
+61,11:10:28,b38,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+62,11:10:31,b39,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+63,11:10:34,b40,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+64,11:10:37,b41,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+65,11:10:40,b42,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+66,11:10:44,b43,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+67,11:10:47,b44,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+68,11:10:50,b45,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+69,11:10:53,b46,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+70,11:10:56,b47,SEE,defect,CONFIRMED,defect,0.358,0.504,126.5,light:for; bank:for:defect,,anomalib 0.511 in 117 ms
+71,11:11:04,b47,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.0
+72,11:11:07,b47,OPEN,bowl reject,CONFIRMED,bowl reject,-1.0,-1.0,5.3,depth:for; colour:for:reject,,witnesses agree
+73,11:11:50,b48,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+74,11:12:16,b49,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+75,11:12:19,b50,SEE,good,CONFIRMED,good,0.558,0.377,129.8,light:for; bank:for:good,,anomalib 0.416 in 120 ms
+76,11:12:19,b50,FIND,"brick at (369, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+77,11:12:22,b51,SEE,good,CONFIRMED,good,0.551,0.392,132.9,light:for; bank:for:good,,anomalib 0.378 in 123 ms
+78,11:12:22,b51,FIND,"brick at (370, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 26 px away; put the brick on a dot
+79,11:12:25,b52,SEE,good,CONFIRMED,good,0.549,0.407,130.9,light:for; bank:for:good,,anomalib 0.352 in 121 ms
+80,11:12:25,b52,FIND,"brick at (369, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+81,11:12:28,b53,SEE,good,CONFIRMED,good,0.515,0.427,120.7,light:for; bank:for:good,,anomalib 0.396 in 110 ms
+82,11:12:28,b53,FIND,"brick at (369, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+83,11:12:32,b54,SEE,good,CONFIRMED,good,0.541,0.373,133.4,light:for; bank:for:good,,anomalib 0.389 in 123 ms
+84,11:12:32,b54,FIND,"brick at (369, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+85,11:12:35,b55,SEE,good,CONFIRMED,good,0.562,0.343,129.6,light:for; bank:for:good,,anomalib 0.409 in 119 ms
+86,11:12:35,b55,FIND,"brick at (369, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+87,11:12:38,b56,SEE,good,CONFIRMED,good,0.545,0.383,138.8,light:for; bank:for:good,,anomalib 0.394 in 128 ms
+88,11:12:38,b56,FIND,"brick at (369, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+89,11:12:41,b57,SEE,good,CONFIRMED,good,0.48,0.424,138.4,light:for; bank:for:good,,anomalib 0.403 in 129 ms
+90,11:12:50,b57,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.9
+91,11:12:58,b57,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+92,11:13:01,b57,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.2,colour:for:accept,,witnesses agree
+93,11:13:12,b58,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+94,11:13:15,b59,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+95,11:13:18,b60,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+96,11:13:21,b61,SEE,defect,CONFIRMED,defect,0.691,0.063,137.0,light:for; bank:for:defect,,anomalib 0.656 in 115 ms
+97,11:13:21,b61,FIND,"brick at (373, 293)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 29 px away; put the brick on a dot
+98,11:13:24,b62,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+99,11:13:27,b63,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+100,11:13:30,b64,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+101,11:13:33,b65,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+102,11:13:38,b66,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+103,11:13:41,b67,SEE,good,CONFIRMED,good,0.488,0.478,123.5,light:for; bank:for:good,,anomalib 0.429 in 113 ms
+104,11:13:41,b67,FIND,"brick at (376, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 34 px away; put the brick on a dot
+105,11:13:44,b68,SEE,good,CONFIRMED,good,0.518,0.488,144.7,light:for; bank:for:good,,anomalib 0.451 in 135 ms
+106,11:13:44,b68,FIND,"brick at (375, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 33 px away; put the brick on a dot
+107,11:13:47,b69,SEE,good,CONFIRMED,good,0.533,0.469,142.3,light:for; bank:for:good,,anomalib 0.442 in 121 ms
+108,11:13:47,b69,FIND,"brick at (375, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 33 px away; put the brick on a dot
+109,11:13:50,b70,SEE,good,CONFIRMED,good,0.479,0.503,114.9,light:for; bank:for:good,,anomalib 0.434 in 105 ms
+110,11:13:50,b70,FIND,"brick at (374, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 32 px away; put the brick on a dot
+111,11:13:53,b71,SEE,good,CONFIRMED,good,0.486,0.496,130.5,light:for; bank:for:good,,anomalib 0.429 in 120 ms
+112,11:13:53,b71,FIND,"brick at (375, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 33 px away; put the brick on a dot
+113,11:13:57,b72,SEE,good,CONFIRMED,good,0.513,0.506,140.4,light:for; bank:for:good,,anomalib 0.466 in 130 ms
+114,11:13:57,b72,FIND,"brick at (375, 286)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 33 px away; put the brick on a dot
+115,11:14:00,b73,SEE,good,CONFIRMED,good,0.431,0.433,116.5,light:for; bank:for:good,,anomalib 0.282 in 107 ms
+116,11:14:08,b73,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+117,11:14:11,b73,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.5,colour:for:accept,,witnesses agree

@@ -1,0 +1,21 @@
+id,time,brick,step,claim,verdict,label,distance,margin,ms,witnesses,outcome,note
+1,00:31:58,b1,SEE,good,CONFIRMED,good,0.536,0.295,160.6,light:for; bank:for:good,,anomalib 0.387 in 150 ms
+2,00:32:06,b1,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+3,00:32:14,b1,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+4,00:32:22,b1,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 6.8
+5,00:32:25,b2,SEE,defect,CONFIRMED,defect,0.671,0.175,130.3,light:for; bank:for:defect,,anomalib 0.603 in 121 ms
+6,00:32:25,b2,FIND,"brick at (328, 324)",NOVEL,no taught pick here,-1.0,-1.0,0.0,,,nearest taught spot 25 px away; put the brick on a dot
+7,00:32:28,b3,SEE,defect,ABSTAIN,defect,0.639,0.031,126.0,light:for; bank:against:good,,anomalib 0.621 in 116 ms
+8,00:32:36,b3,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.1
+9,00:32:40,b3,OPEN,bowl review,CONFIRMED,bowl review,-1.0,-1.0,20.0,depth:for; colour:for:review,,witnesses agree
+10,00:32:47,b4,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+11,00:32:50,b5,SEE,good,CONFIRMED,good,0.492,0.277,128.3,light:for; bank:for:good,,anomalib 0.338 in 118 ms
+12,00:32:58,b5,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.7
+13,00:33:02,b5,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.4,depth:for; colour:for:accept,,witnesses agree
+14,00:33:08,b6,SEE,good,CONFIRMED,good,0.695,0.163,137.8,light:for; bank:for:good,,anomalib 0.407 in 128 ms
+15,00:33:16,b6,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 22.8
+16,00:33:20,b6,OPEN,bowl accept,CONFIRMED,bowl accept,-1.0,-1.0,5.1,depth:for; colour:for:accept,,witnesses agree
+17,00:33:26,b7,SEE,brick,NOVEL,not a brick,-1.0,-1.0,0.0,depth:against:nothing,,"depth says this is not a brick; refused, a person decides"
+18,00:33:29,b8,SEE,defect,CONFIRMED,defect,0.416,0.395,123.4,light:for; bank:for:defect,,anomalib 0.520 in 113 ms
+19,00:33:37,b8,LIFT,held,FLIP,not held,-1.0,-1.0,0.0,jaw:against,,gripper at 13.1
+20,00:33:45,b8,LIFT,held,CONFIRMED,held,-1.0,-1.0,0.0,jaw:for,,gripper at 16.8
