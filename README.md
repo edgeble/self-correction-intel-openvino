@@ -25,7 +25,46 @@ one fixed view    score + heat map    -> verdict; the gates before   the Physica
                                       the ledger                     mover + callback   on the screen
 ```
 
-## The code (written 5 Dec, 01:00 to 07:00; the judge path tested on CPU, the arm path untested until the arm answers)
+## State on 6 Dec, 05:40 (submission day)
+
+The cell runs end to end with the judge on. The night's ledgers are in `runs/` (copied from the station):
+`20261206-0006-judge-on` has 366 rows, 162 looks, 23 bricks placed (green 16, pink 6, blue 1), 134 refusals for
+a brick off its spot, 133 ms per look on CPU (Anomalib 122, judge 10). The honest failures and what changed are in
+[docs/SUBMISSION-2026-12-06.md](docs/SUBMISSION-2026-12-06.md) (PDF: `docs/edgeble-erh2026-submission.pdf`).
+
+**Run the cell** on the station laptop (the repo copy is `~/erh/edgeble-erh2026`):
+
+```
+bash ~/erh/run-cell.sh on        # judge on (default); the ledger goes to runs/<stamp>-judge-on/ledger.csv
+bash ~/erh/run-cell.sh off       # the same cell without the gates
+touch runs/<stamp>-judge-on/STOP # stops a run; crops are in runs/<stamp>/crops, the last view in live.jpg
+```
+
+Clear the pick zone before starting. Bricks go on the four taught spots: `~/erh/spots.jpg` shows them as red
+circles. The cell looks three seconds after the arm is parked and the picture is still; keep hands out.
+
+**Teaching a spot, motors on (the method that works).** Hand-teaching with torque off replayed 1 to 3 cm off.
+Instead, drive the arm from a shell with `cell/arm.py`, in the Studio venv, `PYTHONPATH=. PICK_ROI=210,220,190,195`:
+
+```
+python -m cell.arm pose                              # print the joints
+python -m cell.arm goto -38 24 -48.5 73.5 40.3 65    # above a spot, jaws open at 65
+python -m cell.arm goto -38 54 -48.5 73.5 40.3 65    # fixed jaw on the table, open
+#   put the brick between the jaws, against the fixed jaw
+python -m cell.arm delta grip -60                    # close: about 23 = held, 5.7 = air
+python -m cell.arm delta lift -25                    # lift, check it is held
+python -m cell.arm goto -38 54 -48.5 73.5 40.3 24    # down again
+python -m cell.arm delta grip +41                    # open, the brick stays
+python -m cell.arm goto -38 24 -48.5 73.5 40.3 65    # up
+python -m cell.arm goto -23 -100 -18 97 50 60        # park
+python -m cell.arm brick                             # the brick's pixel from the camera, arm out of view
+```
+
+Append to `data/taught.json` `picks`: `{"px": [x, y], "angle": a, "above": [...], "pick": [...], "closed_gripper": 23,
+"mode": "motor-on"}`. Joint order: pan, lift, elbow, wrist, roll, grip. The four spots on file: pan −38 / −23 by
+elbow −41.5 / −48.9, lift 50 to 55, wrist 73, roll 40.
+
+## The code (judge path and arm path both run on the station as of 6 Dec)
 
 | File | What it is | Runs where |
 |---|---|---|
@@ -38,9 +77,11 @@ one fixed view    score + heat map    -> verdict; the gates before   the Physica
 | `judge/verdict.py` | the judge: CONFIRMED, FLIP, HOLD, ABSTAIN, NOVEL on the WHAT claim; the gate rule for witnesses | either |
 | `judge/ledger.py` | one row per claim with witnesses, verdict, outcome, ms; CSV and JSONL; counts for the screen | either |
 | `cell/calib_from_board.py` | reads the calibration Studio wrote into the servos, saves the JSON the plugin loads | Studio venv |
-| `cell/teach.py` | show picks by hand with torque off: above, pick, close; closed on air; rest; bowls | Studio venv, screen |
-| `cell/mover.py` | the ActionSource: replays shown picks by pixel; the sequence with the two gates in it | Studio venv |
-| `cell/gate.py` | the pick gate (depth, track), the place gate (rim), HELD from the jaw's position | Studio venv |
-| `cell/run.py` | the cell: see, judge, pick, place, ledger; `--judge on|off` | Studio venv, screen |
+| `cell/teach.py` | hand teaching with torque off (kept for the record; replays 1 to 3 cm off, superseded by `cell/arm.py`) | Studio venv, screen |
+| `cell/arm.py` | drive the arm from a shell: pose, delta, goto, brick pixel, snapshot; the motors-on teaching tool | Studio venv |
+| `cell/align.py` | an experiment in aiming by looking from above; off by default | Studio venv |
+| `cell/mover.py` | the ActionSource: the nearest taught spot within 25 px, else refuse; the sequence with the two gates and the HELD check | Studio venv |
+| `cell/gate.py` | the pick gate (depth, track), the place gate (rim + plate colour, flips to where the plate went), HELD from the jaw's position | Studio venv |
+| `cell/run.py` | the cell: wait for stillness, depth height witness, see, judge, find the spot, pick, place, ledger; `--judge on|off --headless` | anomalib-env |
 
 Nothing in this repository contains customer data.
