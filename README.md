@@ -7,6 +7,9 @@ from Saturday afternoon, Bujji and Akhil remote.
 before the gripper closes, a judge checks the claim with evidence the model never used; after each move the
 world answers; only then the row says "placed". Same arm, two rounds, judge off and judge on, counts on the screen.
 
+
+**Submission, 6 Dec 2026.** [The PDF](docs/edgeble-erh2026-submission.pdf) · [judge-on highlights, 91 s](docs/video/edgeble-erh2026-judge-on-highlights.mp4) · [the cup, judge on against judge off, 30 s](docs/video/edgeble-erh2026-cup-judge-on-vs-off.mp4) · ledgers and crops under `runs/` · Studio screenshots under `docs/figures/`.
+
 | Read this | For |
 |---|---|
 | [docs/PLAN.md](docs/PLAN.md) | the cell, the claims and witnesses, the breaks, the build order by hour |
